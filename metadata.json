@@ -1,0 +1,6 @@
+{
+  "name": "ExoPlayer IPTV Player",
+  "description": "A premium, responsive, mobile and TV-friendly IPTV player designed with an ExoPlayer-inspired layout. Supports loading custom M3U playlists from GitHub or any URL with proxy support, category organization, search, and TV remote/keyboard control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
